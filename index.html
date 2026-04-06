@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Web Technologies Demo</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+<h2>История браузера</h2>
+<button id="backBtn">Назад</button>
+<button id="forwardBtn">Вперёд</button>
+
+<hr>
+
+<h2>Анализ текста (Web Worker)</h2>
+<textarea id="textInput" placeholder="Вставьте большой текст..."></textarea>
+<br>
+<button id="analyzeBtn">Анализировать</button>
+
+<ul>
+    <li>Символы (с пробелами): <span id="c1">0</span></li>
+    <li>Символы (без пробелов): <span id="c2">0</span></li>
+    <li>Слова: <span id="c3">0</span></li>
+    <li>Предложения: <span id="c4">0</span></li>
+    <li>Частое слово: <span id="c5">—</span></li>
+    <li>Средняя длина слова: <span id="c6">0</span></li>
+</ul>
+
+<hr>
+
+<h2>Canvas + Анимация</h2>
+<canvas id="canvas" width="400" height="150"></canvas>
+<br>
+<button id="startAnim">Старт</button>
+<button id="stopAnim">Стоп</button>
+
+<hr>
+
+<h2>Фоновое вычисление (Web Worker)</h2>
+<button id="calcBtn">Запустить вычисление</button>
+<p id="workerStatus">Ожидание...</p>
+
+</body>
+</html>
